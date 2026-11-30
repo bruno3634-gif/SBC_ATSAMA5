@@ -426,7 +426,7 @@
     "top_level_sheets": [
       {
         "filename": "SBC.kicad_sch",
-        "name": "MPU",
+        "name": "SBC",
         "uuid": "b39ea71f-2b8c-41ff-b571-9ca0fa56a06f"
       }
     ],
@@ -436,7 +436,15 @@
   "sheets": [
     [
       "b39ea71f-2b8c-41ff-b571-9ca0fa56a06f",
+      "SBC"
+    ],
+    [
+      "09ad91ae-818c-4a2d-b700-8a44de0c6fa6",
       "MPU"
+    ],
+    [
+      "e9462c76-ee44-4b9b-859b-f818b6dc4958",
+      "POWER"
     ]
   ],
   "text_variables": {},

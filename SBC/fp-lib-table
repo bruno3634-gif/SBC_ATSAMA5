@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ATSAMA5D27C-D1G-CU") (type "KiCad") (uri "E:/sbc/SBC_ATSAMA5/libs/ATSAMA5D27C-D1G-CU") (options "") (descr ""))
+)
