@@ -1,0 +1,97 @@
+
+# ==========================================
+# KiCad 10 - Git Ignore
+# ==========================================
+
+# --- Backup files ---
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl-bak
+*~
+*.tmp
+
+# --- Project local settings ---
+*.kicad_prl
+*.kicad_wks.lck
+
+# --- Lock files ---
+*.lck
+
+# --- Autosave / recovery ---
+_autosave-*
+*.autosave
+
+# --- PCB manufacturing outputs ---
+# Gerbers
+*.gbr
+*.ger
+*.gbl
+*.gbo
+*.gbp
+*.gbs
+*.gko
+*.gtl
+*.gto
+*.gtp
+*.gts
+
+# Drill files
+*.drl
+*.xln
+
+# Pick and place
+*.pos
+*.csv
+
+# BOM exports
+# Uncomment if you don't want to version BOMs
+# *.bom.csv
+
+# --- 3D / fabrication outputs ---
+*.step
+*.stp
+*.wrl
+*.svg
+*.pdf
+
+# --- Simulation outputs ---
+*.raw
+*.log
+*.cir
+*.net
+*.spice
+*.tran
+*.ac
+*.dc
+
+# --- Temporary folders ---
+tmp/
+temp/
+cache/
+output/
+outputs/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+
+# ==========================================
+# IMPORTANT: Keep these tracked!
+# ==========================================
+# *.kicad_pro
+# *.kicad_sch
+# *.kicad_pcb
+# *.kicad_sym
+# *.kicad_mod
+# *.kicad_fp
+# *.kicad_dru
+# *.kicad_jobset
+# sym-lib-table
+# fp-lib-table
