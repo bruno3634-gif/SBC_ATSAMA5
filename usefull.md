@@ -1,0 +1,1 @@
+https://ww1.microchip.com/downloads/aemDocuments/documents/MPU32/ProductDocuments/DataSheets/SAMA5D27-SOM1-Data-Sheet-DS60001521.pdf?utm_source=chatgpt.com#page=21
