@@ -430,7 +430,7 @@
         "uuid": "b39ea71f-2b8c-41ff-b571-9ca0fa56a06f"
       }
     ],
-    "used_designators": "U1",
+    "used_designators": "U1-2",
     "variants": []
   },
   "sheets": [
@@ -445,6 +445,10 @@
     [
       "e9462c76-ee44-4b9b-859b-f818b6dc4958",
       "POWER"
+    ],
+    [
+      "fdb01471-8652-4174-b604-bf7d0a058390",
+      "Interfaces"
     ]
   ],
   "text_variables": {},

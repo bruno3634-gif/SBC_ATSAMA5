@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "d26f540c-4e41-4188-95fc-a9379c49ba7c")
+	(uuid "61259701-c2ee-43cf-8b2a-b47366f7e974")
 	(paper "A4")
 	(lib_symbols
 		(symbol "ATSAMA5D27C-D1G-CU:ATSAMA5D27C-D1G-CU"
@@ -6623,7 +6623,7 @@
 	)
 	(symbol
 		(lib_id "ATSAMA5D27C-D1G-CU:ATSAMA5D27C-D1G-CU")
-		(at 251.46 130.81 0)
+		(at 234.95 132.08 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6634,7 +6634,7 @@
 		(fields_autoplaced yes)
 		(uuid "532a8d69-d63b-4296-a95d-6c5806c2bac3")
 		(property "Reference" "U1"
-			(at 251.46 102.87 0)
+			(at 234.95 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6644,7 +6644,7 @@
 			)
 		)
 		(property "Value" "ATSAMA5D27C-D1G-CU"
-			(at 251.46 105.41 0)
+			(at 234.95 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6654,7 +6654,7 @@
 			)
 		)
 		(property "Footprint" "ATSAMA5D27C-D1G-CU:BGA289C80P17X17_1400X1400X120N"
-			(at 251.46 130.81 0)
+			(at 234.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6666,7 +6666,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/ATSAMA5D27C-D1G-CU_Microchip.pdf"
-			(at 251.46 130.81 0)
+			(at 234.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6678,7 +6678,7 @@
 			)
 		)
 		(property "Description" "ARM® Cortex®-A5 Microprocessor IC SAMA5D2 1 Core, 32-Bit 500MHz 289-TFBGA (14x14)"
-			(at 251.46 130.81 0)
+			(at 234.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6690,7 +6690,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/ATSAMA5D27C-D1G-CU_Microchip.pdf"
-			(at 251.46 130.81 0)
+			(at 234.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6702,7 +6702,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Microchip"
-			(at 251.46 130.81 0)
+			(at 234.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6714,7 +6714,7 @@
 			)
 		)
 		(property "MANUGFACTURER" "Microchip"
-			(at 251.46 130.81 0)
+			(at 234.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6726,7 +6726,7 @@
 			)
 		)
 		(property "MPN" "ATSAMA5D27C-D1G-CU"
-			(at 251.46 130.81 0)
+			(at 234.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6738,7 +6738,7 @@
 			)
 		)
 		(property "PARTREV" "DS60001484A"
-			(at 251.46 130.81 0)
+			(at 234.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6750,7 +6750,7 @@
 			)
 		)
 		(property "Package" "TFBGA-289 Microchip"
-			(at 251.46 130.81 0)
+			(at 234.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6762,7 +6762,7 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" "29691"
-			(at 251.46 130.81 0)
+			(at 234.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6774,7 +6774,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/ATSAMA5D27C-D1G-CU/Microchip+Technology/view-part/"
-			(at 251.46 130.81 0)
+			(at 234.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6786,7 +6786,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 251.46 130.81 0)
+			(at 234.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
