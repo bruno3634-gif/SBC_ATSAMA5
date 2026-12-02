@@ -3,4 +3,5 @@
 	(lib (name "ATSAMA5D27C-D1G-CU") (type "KiCad") (uri "${KIPRJMOD}/../libs/ATSAMA5D27C-D1G-CU/ATSAMA5D27C-D1G-CU.kicad_sym") (options "") (descr ""))
 	(lib (name "ATWILC3000-MR110CA") (type "KiCad") (uri "${KIPRJMOD}/../libs/ATWILC3000-MR110CA/ATWILC3000-MR110CA.kicad_sym") (options "") (descr ""))
 	(lib (name "MCP16502TAC-E_S8B") (type "KiCad") (uri "${KIPRJMOD}/../libs/MCP16502TAC-E_S8B/MCP16502TAC-E_S8B.kicad_sym") (options "") (descr ""))
+	(lib (name "LAN8742AI-CZ-TR") (type "KiCad") (uri "${KIPRJMOD}/../libs/LAN8742AI-CZ-TR/LAN8742AI-CZ-TR.kicad_sym") (options "") (descr ""))
 )

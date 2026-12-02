@@ -113,7 +113,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "fdb01471-8652-4174-b604-bf7d0a058390")
-		(property "Sheetname" "Interfaces"
+		(property "Sheetname" "Network"
 			(at 29.21 76.7584 0)
 			(show_name no)
 			(do_not_autoplace no)

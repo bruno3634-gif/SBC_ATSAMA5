@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-02T00:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="sbc-architecture" name="SBC Architecture">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="SBC — proposed system block diagram" style="text;html=1;align=left;verticalAlign=middle;fontSize=22;fontStyle=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="35" y="15" width="1000" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Existing project components are marked EXISTING; additions are PROPOSED. Functional architecture only — verify pin mux, rails, timing and datasheets before schematic capture." style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontColor=#555555;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="35" y="55" width="1450" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="usbcp" value="USB-C POWER INPUT&lt;br&gt;&lt;b&gt;PROPOSED&lt;/b&gt;&lt;br&gt;5 V sink; CC1/CC2 Rd (5.1 kΩ), ESD, fuse, OVP/load switch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="145" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="pd" value="Optional USB-PD sink controller&lt;br&gt;&lt;b&gt;MCP22301&lt;/b&gt; (Microchip)&lt;br&gt;Only if negotiating 9–20 V" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="275" width="250" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="pmic" value="Power management&lt;br&gt;&lt;b&gt;MCP16502&lt;/b&gt;&lt;br&gt;&lt;b&gt;EXISTING&lt;/b&gt;&lt;br&gt;Review input/output rails, sequencing and current budget" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="365" y="195" width="280" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="rails" value="Board power rails&lt;br&gt;3.3 V / core / I/O / peripheral rails&lt;br&gt;Decoupling, sequencing, power-good" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="710" y="195" width="260" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="5 V input" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="usbcp" target="pmic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="Optional negotiated VBUS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="pd" target="pmic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="regulated outputs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="pmic" target="rails">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mpu" value="Main processor / SiP&lt;br&gt;&lt;b&gt;ATSAMA5D27C-D1G-CU&lt;/b&gt;&lt;br&gt;&lt;b&gt;EXISTING&lt;/b&gt;&lt;br&gt;Arm Cortex-A5 + 1 Gbit DDR2 (128 MB)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="700" y="390" width="300" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="power" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="rails" target="mpu">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flash" value="Boot / storage&lt;br&gt;&lt;b&gt;SST26VF064B&lt;/b&gt; QSPI flash&lt;br&gt;Microchip; PROPOSED&lt;br&gt;Check boot strategy / capacity" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="360" y="390" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="sd" value="microSD socket&lt;br&gt;PROPOSED&lt;br&gt;SD/MMC interface + card power switch + ESD" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="360" y="535" width="250" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="QSPI" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="mpu" target="flash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="SD/MMC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="mpu" target="sd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phy" value="10/100 Ethernet PHY&lt;br&gt;&lt;b&gt;LAN8742A&lt;/b&gt; (Microchip)&lt;br&gt;RMII; PROPOSED" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="145" width="230" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="rj45" value="RJ45 + magnetics&lt;br&gt;PROPOSED&lt;br&gt;ESD / common-mode layout" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="145" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="RMII + MDC/MDIO" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="mpu" target="phy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="MII line side" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="phy" target="rj45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wifi" value="Wi-Fi / Bluetooth module&lt;br&gt;&lt;b&gt;ATWILC3000-MR110CA&lt;/b&gt;&lt;br&gt;&lt;b&gt;EXISTING&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="285" width="230" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="SDIO / SPI + control (confirm chosen interface)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="mpu" target="wifi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hub" value="USB 2.0 4-port hub&lt;br&gt;&lt;b&gt;USB2514B&lt;/b&gt; (Microchip)&lt;br&gt;PROPOSED" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="420" width="230" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="usbs" value="USB-A ports (2–4)&lt;br&gt;PROPOSED&lt;br&gt;Per-port current-limited power switches + ESD" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="420" width="190" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="USB host upstream" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="mpu" target="hub">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="USB 2.0 downstream" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="hub" target="usbs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="usbdev" value="USB device / OTG connector&lt;br&gt;PROPOSED&lt;br&gt;Use MPU USB device port; separate from hub" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="555" width="230" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="USB device port" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="mpu" target="usbdev">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hdmi" value="HDMI transmitter&lt;br&gt;&lt;b&gt;ADV7511&lt;/b&gt; (Analog Devices)&lt;br&gt;PROPOSED; RGB input, I²C config, audio optional" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="700" y="570" width="300" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="hdmic" value="HDMI Type-A connector&lt;br&gt;PROPOSED&lt;br&gt;TMDS pairs, DDC, HPD, CEC; ESD" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="700" y="725" width="300" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="24-bit LCD RGB + PCLK/HS/VS/DE" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="mpu" target="hdmi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="HDMI TMDS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="hdmi" target="hdmic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hdminote" value="ADV7511 is not Microchip. It is a suitable example of a parallel RGB-to-HDMI transmitter, but check lifecycle, package, Linux driver, HDMI licensing and exact RGB timing before committing." style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="1035" y="585" width="330" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#d6b656;dashed=1;" edge="1" parent="1" source="hdmi" target="hdminote">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pi" value="40-pin Raspberry Pi-style header&lt;br&gt;&lt;b&gt;PROPOSED&lt;/b&gt;&lt;br&gt;2×20, 2.54 mm&lt;br&gt;3V3, 5V, GND, GPIO, I²C, SPI, UART, PWM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="425" width="260" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="GPIO / peripheral mux" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="mpu" target="pi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pinote" value="Physical 40-pin connector is easy; true HAT compatibility requires Raspberry Pi pin numbering, 3.3 V logic, reserved pins, ID EEPROM (e.g. 24AA02E48) and software/device-tree support. Do not expose 5 V to MPU GPIO." style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="40" y="585" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="led" value="RGB status LED&lt;br&gt;PROPOSED&lt;br&gt;3 PWM/GPIO channels + resistors/driver" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="360" y="690" width="250" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="GPIO / PWM" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="mpu" target="led">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="debug" value="Debug header&lt;br&gt;JTAG + DBGU UART&lt;br&gt;PROPOSED" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="755" width="260" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="JTAG / UART" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="mpu" target="debug">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eeprom" value="Board ID EEPROM&lt;br&gt;&lt;b&gt;24AA02E48&lt;/b&gt; (Microchip)&lt;br&gt;PROPOSED; useful for HAT ID / MAC identity" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="700" width="230" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" value="I²C" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="mpu" target="eeprom">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i2c" value="Shared I²C bus&lt;br&gt;Pull-ups to correct I/O voltage&lt;br&gt;Check address conflicts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="700" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="I²C" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="eeprom" target="i2c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" value="I²C control (shared bus)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="hdmi" target="i2c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="&lt;b&gt;Legend&lt;/b&gt;&lt;br&gt;&lt;font color='#38761d'&gt;Green&lt;/font&gt; = present in uploaded KiCad project&lt;br&gt;&lt;font color='#1c4587'&gt;Blue&lt;/font&gt; = proposed IC / function&lt;br&gt;&lt;font color='#990000'&gt;Red&lt;/font&gt; = proposed connector / external interface&lt;br&gt;&lt;font color='#7f6000'&gt;Yellow&lt;/font&gt; = optional / design decision" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="835" width="190" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="critical" value="&lt;b&gt;Architecture checks before detailed schematic&lt;/b&gt;&lt;br&gt;1. Confirm ATSAMA5D27C-D1G-CU SiP DDR2 and available pin mux.&lt;br&gt;2. Confirm current MCP16502 rail assignments and power sequencing.&lt;br&gt;3. Check USB host/device availability and whether hub upstream fits the chosen port.&lt;br&gt;4. Validate 24-bit RGB pixel clock/resolution against ADV7511.&lt;br&gt;5. Allocate RMII pins and reference clock for LAN8742A.&lt;br&gt;6. Map each Raspberry Pi header pin; avoid conflicts with HDMI, Ethernet, Wi-Fi, SD and debug." style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="365" y="835" width="950" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" value="3.3 V / PHY rails" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1;dashed=1;" edge="1" parent="1" source="rails" target="phy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="3.3 V + 5 V port power" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1;dashed=1;" edge="1" parent="1" source="rails" target="hub">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" value="module supply rails" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1;dashed=1;" edge="1" parent="1" source="rails" target="wifi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
