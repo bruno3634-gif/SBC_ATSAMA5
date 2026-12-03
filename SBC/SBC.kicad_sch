@@ -52,6 +52,63 @@
 		)
 	)
 	(sheet
+		(at 86.36 77.47)
+		(size 46.99 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d77a8c3a-07ad-4ee2-8d96-a8c0ba555873")
+		(property "Sheetname" "Interfaces"
+			(at 86.36 76.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "interfaces.kicad_sch"
+			(at 86.36 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 86.36 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "SBC"
+				(path "/b39ea71f-2b8c-41ff-b571-9ca0fa56a06f"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 88.9 29.21)
 		(size 43.18 25.4)
 		(exclude_from_sim no)

@@ -665,7 +665,7 @@
         "uuid": "b39ea71f-2b8c-41ff-b571-9ca0fa56a06f"
       }
     ],
-    "used_designators": "#PWR1-21,C1-9,R1-2,U1-4",
+    "used_designators": "#PWR1-29,C1-9,J1-3,R1-2,U1-6",
     "variants": []
   },
   "sheets": [
@@ -684,6 +684,10 @@
     [
       "fdb01471-8652-4174-b604-bf7d0a058390",
       "Network"
+    ],
+    [
+      "d77a8c3a-07ad-4ee2-8d96-a8c0ba555873",
+      "Interfaces"
     ]
   ],
   "text_variables": {},
