@@ -1,5 +1,10 @@
 (fp_lib_table
 	(version 7)
-	(lib (name "ATSAMA5D27C-D1G-CU") (type "KiCad") (uri "${KIPRJMOD}/..libs/ATSAMA5D27C-D1G-CU") (options "") (descr ""))
+	(lib (name "ATSAMA5D27C-D1G-CU") (type "KiCad") (uri "${KIPRJMOD}/../libs/ATSAMA5D27C-D1G-CU") (options "") (descr ""))
 	(lib (name "ATWILC3000-MR110CA") (type "KiCad") (uri "${KIPRJMOD}/../libs/ATWILC3000-MR110CA") (options "") (descr ""))
+	(lib (name "1903815-1") (type "KiCad") (uri "${KIPRJMOD}/../libs/1903815-1") (options "") (descr ""))
+	(lib (name "2201778-1") (type "KiCad") (uri "${KIPRJMOD}/../libs/2201778-1") (options "") (descr ""))
+	(lib (name "LAN8742AI-CZ-TR") (type "KiCad") (uri "${KIPRJMOD}/../libs/LAN8742AI-CZ-TR") (options "") (descr ""))
+	(lib (name "MCP16502TAC-E_S8B") (type "KiCad") (uri "${KIPRJMOD}/../libs/MCP16502TAC-E_S8B") (options "") (descr ""))
+	(lib (name "2345986-1") (type "KiCad") (uri "${KIPRJMOD}/../libs/2345986-1") (options "") (descr ""))
 )
