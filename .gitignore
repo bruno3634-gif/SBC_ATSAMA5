@@ -3,6 +3,11 @@
 # KiCad 10 - Git Ignore
 # ==========================================
 
+# --- Local history and backups ---
+.history/
+*-backups/
+*.bkp
+
 # --- Backup files ---
 *.bak
 *.bck
