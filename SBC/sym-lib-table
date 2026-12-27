@@ -7,4 +7,5 @@
 	(lib (name "1903815-1") (type "KiCad") (uri "${KIPRJMOD}/../libs/1903815-1/1903815-1.kicad_sym") (options "") (descr ""))
 	(lib (name "2345986-1") (type "KiCad") (uri "${KIPRJMOD}/../libs/2345986-1/2345986-1.kicad_sym") (options "") (descr ""))
 	(lib (name "2201778-1") (type "KiCad") (uri "${KIPRJMOD}/../libs/2201778-1/2201778-1.kicad_sym") (options "") (descr ""))
+	(lib (name "365710M1R5T") (type "KiCad") (uri "${KIPRJMOD}/../libs/365710M1R5T/365710M1R5T.kicad_sym") (options "") (descr ""))
 )
