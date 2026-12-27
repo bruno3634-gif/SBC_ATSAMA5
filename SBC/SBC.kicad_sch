@@ -181,7 +181,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "inbterfaces.kicad_sch"
+		(property "Sheetfile" "network.kicad_sch"
 			(at 29.21 102.1846 0)
 			(show_name no)
 			(do_not_autoplace no)
