@@ -52,6 +52,52 @@
 		)
 	)
 	(sheet
+		(at 144.78 29.21)
+		(size 46.99 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2e9b1e10-7417-4c3b-b09b-c2be959d4905")
+		(property "Sheetname" "GPIO_USB"
+			(at 144.78 28.4984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "gpio_usb.kicad_sch"
+			(at 144.78 55.1946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SBC"
+				(path "/b39ea71f-2b8c-41ff-b571-9ca0fa56a06f"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 86.36 77.47)
 		(size 46.99 24.13)
 		(exclude_from_sim no)
@@ -207,52 +253,6 @@
 			(project "SBC"
 				(path "/b39ea71f-2b8c-41ff-b571-9ca0fa56a06f"
 					(page "4")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 144.78 29.21)
-		(size 46.99 25.4)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "2e9b1e10-7417-4c3b-b09b-c2be959d4905")
-		(property "Sheetname" "GPIO_USB"
-			(at 144.78 28.4984 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "gpio_usb.kicad_sch"
-			(at 144.78 55.1946 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "SBC"
-				(path "/b39ea71f-2b8c-41ff-b571-9ca0fa56a06f"
-					(page "6")
 				)
 			)
 		)
