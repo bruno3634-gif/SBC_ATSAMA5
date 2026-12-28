@@ -688,6 +688,10 @@
     [
       "d77a8c3a-07ad-4ee2-8d96-a8c0ba555873",
       "Interfaces"
+    ],
+    [
+      "2e9b1e10-7417-4c3b-b09b-c2be959d4905",
+      "GPIO_USB"
     ]
   ],
   "text_variables": {},
