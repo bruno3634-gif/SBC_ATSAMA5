@@ -4,7 +4,54 @@
 	(generator_version "10.0")
 	(uuid "b39ea71f-2b8c-41ff-b571-9ca0fa56a06f")
 	(paper "A4")
+	(title_block
+		(title "SBC_ATSAMA5 — Root Hierarchy & System Overview")
+		(date "2026-12-30")
+		(rev "1.0")
+		(company "SBC_ATSAMA5")
+		(comment 1 "ATSAMA5D27C-D1G-CU (128MB DDR2 SiP) | MCP16502TAA | SST26VF064BT QSPI")
+		(comment 2 "LAN8742A RMII + HFJ11-E2450HRL | ATWILC3000 Wi-Fi/BT | USB2514B 4-Port Hub")
+		(comment 3 "240 Parts | 270 Nets | 0 ERC | Strict <5.8V OVLO (ADR-0005) | No HDMI")
+	)
 	(lib_symbols)
+	(text "SYSTEM OVERVIEW & DESIGN NOTES"
+		(exclude_from_sim no)
+		(at 20 114.5 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+				(color 24 56 108 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "4b648ae6-8e1e-4240-8919-a2a87f5a58a5")
+	)
+	(text "SHEET INDEX\n  2/6  MPU        ATSAMA5D27C, clocks, QSPI1 flash, JTAG, UART1, decoupling\n  3/6  POWER      USB-C 5V, LTC4365 OVLO (<5.8V), TPS259251 eFuse, MCP16502TAA\n  4/6  Network    LAN8742A RMII PHY, ATWILC3000 Wi-Fi/BT, 24AA02E48 MAC EEPROM\n  5/6  Interfaces Dual USB-A, microSD + ESD, RJ45 magjack, RGB status LED\n  6/6  GPIO_USB   USB2514B hub, J4 5V limit/blocking, 40-pin header + TVS\n\nPOWER TREE  VBUS_USBC -> [U22/Q1-Q2 <5.8V OVLO] -> VBUS_OVP -> [U12 3.18A] -> VIN\n            -> +5V (USB/J4_5V) | +3V3 (Buck1) | +1V8_DDR (Buck2) | +1V25 (Buck3)\n\nBOOT & I2C  QSPI1_IOSET2 (U11 8MB): J6 shunt ON=boot, OFF=SAM-BA recovery\n            Shared I2C (TWI0 PD21/22): U21=0x50 | U3=0x5B | J4.3/5 (3.3V only)\n\nSAFETY      J4 expansion GPIOs are 3.3V ONLY (never apply 5V). UART1 shared w/ J4.8/10."
+		(exclude_from_sim no)
+		(at 20 118 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+				(color 72 86 104 1)
+			)
+			(justify left top)
+		)
+		(uuid "aa762e5f-35b8-41ae-b854-5b87b10d669b")
+	)
+	(text "HIERARCHY SHEETS"
+		(exclude_from_sim no)
+		(at 20 22 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+				(color 24 56 108 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "eb181b4c-1404-43dd-b16f-f84cf27cae0d")
+	)
 	(sheet
 		(at 27.94 29.21)
 		(size 46.99 25.4)
