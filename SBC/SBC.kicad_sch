@@ -11,33 +11,107 @@
 		(company "SBC_ATSAMA5")
 		(comment 1 "ATSAMA5D27C-D1G-CU (128MB DDR2 SiP) | MCP16502TAA | SST26VF064BT QSPI")
 		(comment 2 "LAN8742A RMII + HFJ11-E2450HRL | ATWILC3000 Wi-Fi/BT | USB2514B 4-Port Hub")
-		(comment 3 "240 Parts | 270 Nets | 0 ERC | Strict <5.8V OVLO (ADR-0005) | No HDMI")
 	)
-	(lib_symbols)
-	(text "SYSTEM OVERVIEW & DESIGN NOTES"
-		(exclude_from_sim no)
-		(at 20 114.5 0)
-		(effects
-			(font
-				(size 1.8 1.8)
-				(bold yes)
-				(color 24 56 108 1)
+	(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
 			)
-			(justify left bottom)
-		)
-		(uuid "4b648ae6-8e1e-4240-8919-a2a87f5a58a5")
-	)
-	(text "SHEET INDEX\n  2/6  MPU        ATSAMA5D27C, clocks, QSPI1 flash, JTAG, UART1, decoupling\n  3/6  POWER      USB-C 5V, LTC4365 OVLO (<5.8V), TPS259251 eFuse, MCP16502TAA\n  4/6  Network    LAN8742A RMII PHY, ATWILC3000 Wi-Fi/BT, 24AA02E48 MAC EEPROM\n  5/6  Interfaces Dual USB-A, microSD + ESD, RJ45 magjack, RGB status LED\n  6/6  GPIO_USB   USB2514B hub, J4 5V limit/blocking, 40-pin header + TVS\n\nPOWER TREE  VBUS_USBC -> [U22/Q1-Q2 <5.8V OVLO] -> VBUS_OVP -> [U12 3.18A] -> VIN\n            -> +5V (USB/J4_5V) | +3V3 (Buck1) | +1V8_DDR (Buck2) | +1V25 (Buck3)\n\nBOOT & I2C  QSPI1_IOSET2 (U11 8MB): J6 shunt ON=boot, OFF=SAM-BA recovery\n            Shared I2C (TWI0 PD21/22): U21=0x50 | U3=0x5B | J4.3/5 (3.3V only)\n\nSAFETY      J4 expansion GPIOs are 3.3V ONLY (never apply 5V). UART1 shared w/ J4.8/10."
-		(exclude_from_sim no)
-		(at 20 118 0)
-		(effects
-			(font
-				(size 1.15 1.15)
-				(color 72 86 104 1)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
-			(justify left top)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
 		)
-		(uuid "aa762e5f-35b8-41ae-b854-5b87b10d669b")
 	)
 	(text "HIERARCHY SHEETS"
 		(exclude_from_sim no)
@@ -300,6 +374,319 @@
 			(project "SBC"
 				(path "/b39ea71f-2b8c-41ff-b571-9ca0fa56a06f"
 					(page "4")
+				)
+			)
+		)
+	)
+	(text "MOUNTING HOLES (4x M3)"
+		(exclude_from_sim no)
+		(at 20 138 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+				(color 24 56 108 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "007eeb15-aad1-4d1d-9e58-9fd92f0f1a70")
+	)
+	(text "90 x 65 mm R3 outline | 82 x 57 mm symmetric grid (4 mm inset) | Non-plated M3 standoffs"
+		(exclude_from_sim no)
+		(at 20 142 0)
+		(effects
+			(font
+				(size 1 1)
+				(color 70 80 95 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1150fbfb-9421-4123-878d-c88065f2fdbe")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 27.94 152.4 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "8567bc7d-17f0-4ddf-a05d-0263edc857fa")
+		(property "Reference" "H1"
+			(at 27.94 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 27.94 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 27.94 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 27.94 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 27.94 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "SBC"
+				(path "/b39ea71f-2b8c-41ff-b571-9ca0fa56a06f"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 43.18 152.4 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "de0ce722-cc07-48cc-8ef9-42e07b91d378")
+		(property "Reference" "H2"
+			(at 43.18 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 43.18 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 43.18 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 43.18 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 43.18 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "SBC"
+				(path "/b39ea71f-2b8c-41ff-b571-9ca0fa56a06f"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 58.42 152.4 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "85cee492-b575-4750-87e3-1e41ade0fbbe")
+		(property "Reference" "H3"
+			(at 58.42 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 58.42 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 58.42 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 58.42 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "SBC"
+				(path "/b39ea71f-2b8c-41ff-b571-9ca0fa56a06f"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 73.66 152.4 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "2cd2d6ea-6d19-4119-8c7f-0c381d8c3e63")
+		(property "Reference" "H4"
+			(at 73.66 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 73.66 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 73.66 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 73.66 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 73.66 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "SBC"
+				(path "/b39ea71f-2b8c-41ff-b571-9ca0fa56a06f"
+					(reference "H4")
+					(unit 1)
 				)
 			)
 		)

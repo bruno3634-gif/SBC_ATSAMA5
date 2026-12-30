@@ -3535,7 +3535,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:LED_RGBA"
+		(symbol "Device:LED_ABRG"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -3555,7 +3555,7 @@
 					)
 				)
 			)
-			(property "Value" "LED_RGBA"
+			(property "Value" "LED_ABRG"
 				(at 0 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3587,7 +3587,7 @@
 					)
 				)
 			)
-			(property "Description" "RGB LED, red/green/blue/anode"
+			(property "Description" "RGB LED, anode/blue/red/green"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3620,7 +3620,7 @@
 					)
 				)
 			)
-			(symbol "LED_RGBA_0_0"
+			(symbol "LED_ABRG_0_0"
 				(text "R"
 					(at -1.905 3.81 0)
 					(effects
@@ -3646,7 +3646,7 @@
 					)
 				)
 			)
-			(symbol "LED_RGBA_0_1"
+			(symbol "LED_ABRG_0_1"
 				(polyline
 					(pts
 						(xy -1.27 6.35) (xy -1.27 3.81)
@@ -3978,11 +3978,11 @@
 					)
 				)
 			)
-			(symbol "LED_RGBA_1_1"
+			(symbol "LED_ABRG_1_1"
 				(pin passive line
-					(at -5.08 5.08 0)
+					(at 5.08 0 180)
 					(length 2.54)
-					(name "RK"
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3990,24 +3990,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "GK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4025,6 +4007,24 @@
 							)
 						)
 					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 2.54)
+					(name "RK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 					(number "3"
 						(effects
 							(font
@@ -4034,9 +4034,9 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
+					(at -5.08 0 0)
 					(length 2.54)
-					(name "A"
+					(name "GK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7917,7 +7917,7 @@
 				)
 			)
 		)
-		(property "Value" "330R"
+		(property "Value" "220R"
 			(at 316.23 195.834 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9196,7 +9196,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47k"
+		(property "Value" "47k 1%"
 			(at 280.035 55.626 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9515,7 +9515,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22nF"
+		(property "Value" "100nF"
 			(at 128.27 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9526,7 +9526,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 130.81 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9653,7 +9653,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED_RGBA")
+		(lib_id "Device:LED_ABRG")
 		(at 331.47 199.39 0)
 		(unit 1)
 		(body_style 1)
