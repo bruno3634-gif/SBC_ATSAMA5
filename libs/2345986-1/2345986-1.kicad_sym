@@ -49,7 +49,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at -17.78 -10.16 0) (length 5.08) hide
+      (pin passive line (at -17.78 -10.16 0) (length 5.08) hide
         (name "GND_A"
           (effects (font (size 1.016 1.016)))
         )
@@ -81,7 +81,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at -17.78 12.7 0) (length 5.08) hide
+      (pin passive line (at -17.78 12.7 0) (length 5.08) hide
         (name "VBUS_A"
           (effects (font (size 1.016 1.016)))
         )
@@ -177,7 +177,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 17.78 -10.16 180.0) (length 5.08) hide
+      (pin passive line (at 17.78 -10.16 180.0) (length 5.08) hide
         (name "GND_B"
           (effects (font (size 1.016 1.016)))
         )
@@ -209,7 +209,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 17.78 12.7 180.0) (length 5.08) hide
+      (pin passive line (at 17.78 12.7 180.0) (length 5.08) hide
         (name "VBUS_B"
           (effects (font (size 1.016 1.016)))
         )

@@ -1220,7 +1220,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin input line (at -20.32 -2.54 0) (length 5.08)
+      (pin output line (at -20.32 -2.54 0) (length 5.08)
         (name "SHDN"
           (effects (font (size 1.016 1.016)))
         )
@@ -1345,7 +1345,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 48.26 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 48.26 180.0) (length 5.08) hide
         (name "VDDANA"
           (effects (font (size 1.016 1.016)))
         )
@@ -1361,7 +1361,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -2.54 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -2.54 180.0) (length 5.08) hide
         (name "GNDANA"
           (effects (font (size 1.016 1.016)))
         )
@@ -1377,7 +1377,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 45.72 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 45.72 180.0) (length 5.08) hide
         (name "VDDIODDR"
           (effects (font (size 1.016 1.016)))
         )
@@ -1385,7 +1385,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 45.72 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 45.72 180.0) (length 5.08) hide
         (name "VDDIODDR"
           (effects (font (size 1.016 1.016)))
         )
@@ -1393,7 +1393,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 45.72 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 45.72 180.0) (length 5.08) hide
         (name "VDDIODDR"
           (effects (font (size 1.016 1.016)))
         )
@@ -1401,7 +1401,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 45.72 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 45.72 180.0) (length 5.08) hide
         (name "VDDIODDR"
           (effects (font (size 1.016 1.016)))
         )
@@ -1409,7 +1409,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 45.72 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 45.72 180.0) (length 5.08) hide
         (name "VDDIODDR"
           (effects (font (size 1.016 1.016)))
         )
@@ -1417,7 +1417,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 45.72 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 45.72 180.0) (length 5.08) hide
         (name "VDDIODDR"
           (effects (font (size 1.016 1.016)))
         )
@@ -1433,7 +1433,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -5.08 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -5.08 180.0) (length 5.08) hide
         (name "GNDIODDR"
           (effects (font (size 1.016 1.016)))
         )
@@ -1441,7 +1441,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -5.08 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -5.08 180.0) (length 5.08) hide
         (name "GNDIODDR"
           (effects (font (size 1.016 1.016)))
         )
@@ -1449,7 +1449,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -5.08 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -5.08 180.0) (length 5.08) hide
         (name "GNDIODDR"
           (effects (font (size 1.016 1.016)))
         )
@@ -1457,7 +1457,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -5.08 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -5.08 180.0) (length 5.08) hide
         (name "GNDIODDR"
           (effects (font (size 1.016 1.016)))
         )
@@ -1465,7 +1465,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -5.08 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -5.08 180.0) (length 5.08) hide
         (name "GNDIODDR"
           (effects (font (size 1.016 1.016)))
         )
@@ -1473,7 +1473,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -5.08 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -5.08 180.0) (length 5.08) hide
         (name "GNDIODDR"
           (effects (font (size 1.016 1.016)))
         )
@@ -1489,7 +1489,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 43.18 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 43.18 180.0) (length 5.08) hide
         (name "VDDCORE"
           (effects (font (size 1.016 1.016)))
         )
@@ -1497,7 +1497,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 43.18 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 43.18 180.0) (length 5.08) hide
         (name "VDDCORE"
           (effects (font (size 1.016 1.016)))
         )
@@ -1505,7 +1505,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 43.18 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 43.18 180.0) (length 5.08) hide
         (name "VDDCORE"
           (effects (font (size 1.016 1.016)))
         )
@@ -1513,7 +1513,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 43.18 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 43.18 180.0) (length 5.08) hide
         (name "VDDCORE"
           (effects (font (size 1.016 1.016)))
         )
@@ -1521,7 +1521,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 43.18 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 43.18 180.0) (length 5.08) hide
         (name "VDDCORE"
           (effects (font (size 1.016 1.016)))
         )
@@ -1537,7 +1537,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -7.62 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -7.62 180.0) (length 5.08) hide
         (name "GNDCORE"
           (effects (font (size 1.016 1.016)))
         )
@@ -1545,7 +1545,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -7.62 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -7.62 180.0) (length 5.08) hide
         (name "GNDCORE"
           (effects (font (size 1.016 1.016)))
         )
@@ -1553,7 +1553,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -7.62 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -7.62 180.0) (length 5.08) hide
         (name "GNDCORE"
           (effects (font (size 1.016 1.016)))
         )
@@ -1561,7 +1561,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -7.62 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -7.62 180.0) (length 5.08) hide
         (name "GNDCORE"
           (effects (font (size 1.016 1.016)))
         )
@@ -1569,7 +1569,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -7.62 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -7.62 180.0) (length 5.08) hide
         (name "GNDCORE"
           (effects (font (size 1.016 1.016)))
         )
@@ -1585,7 +1585,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 40.64 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 40.64 180.0) (length 5.08) hide
         (name "VDDIOP0"
           (effects (font (size 1.016 1.016)))
         )
@@ -1601,7 +1601,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -10.16 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -10.16 180.0) (length 5.08) hide
         (name "GNDIOP0"
           (effects (font (size 1.016 1.016)))
         )
@@ -1617,7 +1617,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 38.1 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 38.1 180.0) (length 5.08) hide
         (name "VDDIOP1"
           (effects (font (size 1.016 1.016)))
         )
@@ -1633,7 +1633,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -12.7 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -12.7 180.0) (length 5.08) hide
         (name "GNDIOP1"
           (effects (font (size 1.016 1.016)))
         )
@@ -1817,7 +1817,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 7.62 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 7.62 180.0) (length 5.08) hide
         (name "DDRM_VDD"
           (effects (font (size 1.016 1.016)))
         )
@@ -1825,7 +1825,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 7.62 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 7.62 180.0) (length 5.08) hide
         (name "DDRM_VDD"
           (effects (font (size 1.016 1.016)))
         )
@@ -1833,7 +1833,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 7.62 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 7.62 180.0) (length 5.08) hide
         (name "DDRM_VDD"
           (effects (font (size 1.016 1.016)))
         )
@@ -1841,7 +1841,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 7.62 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 7.62 180.0) (length 5.08) hide
         (name "DDRM_VDD"
           (effects (font (size 1.016 1.016)))
         )
@@ -1849,7 +1849,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 7.62 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 7.62 180.0) (length 5.08) hide
         (name "DDRM_VDD"
           (effects (font (size 1.016 1.016)))
         )
@@ -1857,7 +1857,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 7.62 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 7.62 180.0) (length 5.08) hide
         (name "DDRM_VDD"
           (effects (font (size 1.016 1.016)))
         )
@@ -1865,7 +1865,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 7.62 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 7.62 180.0) (length 5.08) hide
         (name "DDRM_VDD"
           (effects (font (size 1.016 1.016)))
         )
@@ -1889,7 +1889,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 2.54 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 2.54 180.0) (length 5.08) hide
         (name "DDRM_VDDLQ"
           (effects (font (size 1.016 1.016)))
         )
@@ -1897,7 +1897,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 2.54 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 2.54 180.0) (length 5.08) hide
         (name "DDRM_VDDLQ"
           (effects (font (size 1.016 1.016)))
         )
@@ -1905,7 +1905,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 2.54 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 2.54 180.0) (length 5.08) hide
         (name "DDRM_VDDLQ"
           (effects (font (size 1.016 1.016)))
         )
@@ -1913,7 +1913,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 2.54 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 2.54 180.0) (length 5.08) hide
         (name "DDRM_VDDLQ"
           (effects (font (size 1.016 1.016)))
         )
@@ -1921,7 +1921,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 2.54 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 2.54 180.0) (length 5.08) hide
         (name "DDRM_VDDLQ"
           (effects (font (size 1.016 1.016)))
         )
@@ -1937,7 +1937,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -40.64 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -40.64 180.0) (length 5.08) hide
         (name "DDRM_VSS"
           (effects (font (size 1.016 1.016)))
         )
@@ -1945,7 +1945,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -40.64 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -40.64 180.0) (length 5.08) hide
         (name "DDRM_VSS"
           (effects (font (size 1.016 1.016)))
         )
@@ -1953,7 +1953,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -40.64 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -40.64 180.0) (length 5.08) hide
         (name "DDRM_VSS"
           (effects (font (size 1.016 1.016)))
         )
@@ -1961,7 +1961,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -40.64 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -40.64 180.0) (length 5.08) hide
         (name "DDRM_VSS"
           (effects (font (size 1.016 1.016)))
         )
@@ -1969,7 +1969,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -40.64 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -40.64 180.0) (length 5.08) hide
         (name "DDRM_VSS"
           (effects (font (size 1.016 1.016)))
         )
@@ -1977,7 +1977,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -40.64 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -40.64 180.0) (length 5.08) hide
         (name "DDRM_VSS"
           (effects (font (size 1.016 1.016)))
         )
@@ -1985,7 +1985,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -40.64 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -40.64 180.0) (length 5.08) hide
         (name "DDRM_VSS"
           (effects (font (size 1.016 1.016)))
         )
@@ -2009,7 +2009,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -45.72 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -45.72 180.0) (length 5.08) hide
         (name "DDRM_VSSQ"
           (effects (font (size 1.016 1.016)))
         )
@@ -2017,7 +2017,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -45.72 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -45.72 180.0) (length 5.08) hide
         (name "DDRM_VSSQ"
           (effects (font (size 1.016 1.016)))
         )
@@ -2025,7 +2025,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -45.72 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -45.72 180.0) (length 5.08) hide
         (name "DDRM_VSSQ"
           (effects (font (size 1.016 1.016)))
         )
@@ -2033,7 +2033,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -45.72 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -45.72 180.0) (length 5.08) hide
         (name "DDRM_VSSQ"
           (effects (font (size 1.016 1.016)))
         )
@@ -2041,7 +2041,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 20.32 -45.72 180.0) (length 5.08) hide
+      (pin passive line (at 20.32 -45.72 180.0) (length 5.08) hide
         (name "DDRM_VSSQ"
           (effects (font (size 1.016 1.016)))
         )

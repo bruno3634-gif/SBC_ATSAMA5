@@ -144,7 +144,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at -15.24 -20.32 0) (length 5.08) hide
+      (pin passive line (at -15.24 -20.32 0) (length 5.08) hide
         (name "SHELL_GND"
           (effects (font (size 1.016 1.016)))
         )
@@ -152,7 +152,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at -15.24 -20.32 0) (length 5.08) hide
+      (pin passive line (at -15.24 -20.32 0) (length 5.08) hide
         (name "SHELL_GND"
           (effects (font (size 1.016 1.016)))
         )
@@ -160,7 +160,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at -15.24 -20.32 0) (length 5.08) hide
+      (pin passive line (at -15.24 -20.32 0) (length 5.08) hide
         (name "SHELL_GND"
           (effects (font (size 1.016 1.016)))
         )
@@ -168,7 +168,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at -15.24 -20.32 0) (length 5.08) hide
+      (pin passive line (at -15.24 -20.32 0) (length 5.08) hide
         (name "SHELL_GND"
           (effects (font (size 1.016 1.016)))
         )
@@ -176,7 +176,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at -15.24 -20.32 0) (length 5.08) hide
+      (pin passive line (at -15.24 -20.32 0) (length 5.08) hide
         (name "SHELL_GND"
           (effects (font (size 1.016 1.016)))
         )

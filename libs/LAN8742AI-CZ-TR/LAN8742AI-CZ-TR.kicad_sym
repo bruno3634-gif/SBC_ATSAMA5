@@ -52,7 +52,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 30.48 20.32 180.0) (length 5.08)
+      (pin power_out line (at 30.48 20.32 180.0) (length 5.08)
         (name "VDDCR"
           (effects (font (size 1.016 1.016)))
         )

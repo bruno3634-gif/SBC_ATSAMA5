@@ -108,7 +108,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin output line (at 17.78 33.02 180.0) (length 5.08)
+      (pin power_out line (at 17.78 33.02 180.0) (length 5.08)
         (name "OUT1"
           (effects (font (size 1.016 1.016)))
         )
@@ -156,7 +156,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin output line (at 17.78 25.4 180.0) (length 5.08)
+      (pin power_out line (at 17.78 25.4 180.0) (length 5.08)
         (name "OUT2"
           (effects (font (size 1.016 1.016)))
         )
@@ -180,7 +180,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin output line (at 17.78 2.54 180.0) (length 5.08)
+      (pin power_out line (at 17.78 2.54 180.0) (length 5.08)
         (name "LOUT1"
           (effects (font (size 1.016 1.016)))
         )
@@ -196,7 +196,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin output line (at 17.78 0.0 180.0) (length 5.08)
+      (pin power_out line (at 17.78 0.0 180.0) (length 5.08)
         (name "LOUT2"
           (effects (font (size 1.016 1.016)))
         )
@@ -228,7 +228,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin output line (at 17.78 17.78 180.0) (length 5.08)
+      (pin power_out line (at 17.78 17.78 180.0) (length 5.08)
         (name "OUT3"
           (effects (font (size 1.016 1.016)))
         )
@@ -284,7 +284,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin output line (at 17.78 10.16 180.0) (length 5.08)
+      (pin power_out line (at 17.78 10.16 180.0) (length 5.08)
         (name "OUT4"
           (effects (font (size 1.016 1.016)))
         )
